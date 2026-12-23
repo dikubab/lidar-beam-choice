@@ -1,0 +1,13 @@
+weights/
+nuscenes-mini/
+cache/
+sample/
+*.pth
+*.pt
+*.pkl
+*.npz
+*.tgz
+.venv*/
+__pycache__/
+.DS_Store
+.claude/

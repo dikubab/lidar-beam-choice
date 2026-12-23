@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 468" width="880" height="468" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" role="img" aria-label="Accuracy of one published BEVFusion model for nine choices of four LiDAR beams, from 16.5 to 67.8 mAP; 82.7 with all 32 beams.">
+<rect width="880" height="468" fill="#fff"/>
+<text x="24.0" y="34.0" font-size="20" fill="#191919" text-anchor="start" font-weight="600">One model, four beams, very different scores</text>
+<text x="24.0" y="58.0" font-size="14" fill="#666666" text-anchor="start" font-weight="400">mAP of the same published BEVFusion. Only the choice of the 4 beams kept changes. 81 frames, 2 scenes.</text>
+<line x1="300.0" x2="300.0" y1="98" y2="410" stroke="#e7e7e7"/>
+<text x="300.0" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="404.44444444444446" x2="404.44444444444446" y1="98" y2="410" stroke="#e7e7e7"/>
+<text x="404.4" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">20</text>
+<line x1="508.8888888888889" x2="508.8888888888889" y1="98" y2="410" stroke="#e7e7e7"/>
+<text x="508.9" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">40</text>
+<line x1="613.3333333333333" x2="613.3333333333333" y1="98" y2="410" stroke="#e7e7e7"/>
+<text x="613.3" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">60</text>
+<line x1="717.7777777777778" x2="717.7777777777778" y1="98" y2="410" stroke="#e7e7e7"/>
+<text x="717.8" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">80</text>
+<text x="290.0" y="126.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Near horizon: 18, 20, 22, 24 (FUTR3D)</text>
+<path d="M300 110H649.9a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="660.9" y="126.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">67.8</text>
+<text x="290.0" y="160.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 5, 13, 21, 29</text>
+<path d="M300 144H473.1a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="484.1" y="160.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">33.9</text>
+<text x="290.0" y="194.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 6, 14, 22, 30</text>
+<path d="M300 178H470.1a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="481.1" y="194.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">33.3</text>
+<text x="290.0" y="228.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 4, 12, 20, 28</text>
+<path d="M300 212H451.2a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="462.2" y="228.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">29.7</text>
+<text x="290.0" y="262.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 7, 15, 23, 31</text>
+<path d="M300 246H447.3a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="458.3" y="262.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">29.0</text>
+<text x="290.0" y="296.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 3, 11, 19, 27</text>
+<path d="M300 280H400.8a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="411.8" y="296.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">20.1</text>
+<text x="290.0" y="330.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 0, 8, 16, 24</text>
+<path d="M300 314H400.5a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="411.5" y="330.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">20.0</text>
+<text x="290.0" y="364.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 2, 10, 18, 26</text>
+<path d="M300 348H385.9a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="396.9" y="364.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">17.2</text>
+<text x="290.0" y="398.0" font-size="13" fill="#191919" text-anchor="end" font-weight="400">Evenly spread: 1, 9, 17, 25 (MultiCorrupt)</text>
+<path d="M300 382H382.2a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4H300z" fill="#257de0"/>
+<text x="393.2" y="398.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">16.5</text>
+<line x1="731.9" x2="731.9" y1="98" y2="410" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="856" y="90.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">All 32 beams: 82.7</text>
+<text x="535.0" y="454.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Mean average precision over the 7 object types present</text>
+</svg>
